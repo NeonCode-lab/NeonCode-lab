@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**NeonCode-lab/NeonCode-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# `Hello, World!`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🖤 Just another developer.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,100:7c3aed&height=180&section=header&text=Welcome%20to%20my%20profile&fontColor=ffffff&fontSize=30&animation=fadeIn"/>
+
+**Learning • Creating • Exploring**
+
+---
+
+### ⚡ Tech Stack
+
+![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=red)
+
+### 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&title_color=a78bfa&text_color=ffffff)
+
+</div>
