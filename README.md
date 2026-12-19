@@ -1,69 +1,109 @@
 
 <div align="center">
 
-<img src="assets/anime.png" width="280" />
+<img src="assets/anime.png" width="280" alt="NeonCode Lab mascot"/>
 
 # NEONCODE-LAB
 
-### `Digital Creator • Linux Enthusiast • Developer`
+### `DIGITAL GHOST // IDENTITY 001`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Welcome+to+my+digital+world;Building+something+interesting;Code.+Create.+Repeat."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=I+don't+follow+the+digital+world.;I+build+my+own.;Welcome+to+my+digital+universe."/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=NeonCode-lab&color=0284c7&style=flat-square)
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=NeonCode-lab&color=0284c7&style=flat-square&label=VISITORS)
+
+[![GitHub](https://img.shields.io/badge/GitHub-NEONCODE--LAB-0c4a6e?style=flat-square&logo=github)](https://github.com/NeonCode-lab)
 
 </div>
 
 ---
 
-## ABOUT ME
+## `01 // IDENTITY`
 
 ```yaml
-username: NeonCode-lab
-interests:
-  - Linux
-  - Programming
-  - Game Development
-  - Open Source
-motto: "Create your own universe."
+name: NEONCODE-LAB
+alias: Digital Ghost
+type: Developer in Progress
+world: Digital
+status: Exploring
 ```
 
-## TECH STACK
+> I don't follow the digital world. I build my own.
+
+A curious mind exploring technology, creating things, and turning ideas into reality.
+
+---
+
+## `02 // TECH ARSENAL`
 
 <div align="center">
 
-### Programming & Tools
+**PROGRAMMING LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=python,kotlin,bash,linux,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,kotlin,bash&theme=dark"/>
 
-### Game Development
+**OPERATING SYSTEM & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark"/>
+
+**GAME DEVELOPMENT**
 
 <img src="https://skillicons.dev/icons?i=godot&theme=dark"/>
 
 </div>
 
-## GITHUB STATS
+---
+
+## `03 // GITHUB INTELLIGENCE`
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=NeonCode-lab&show_icons=true&theme=transparent&hide_border=true&title_color=38bdf8&icon_color=0ea5e9&text_color=cbd5e1"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=NeonCode-lab&show_icons=true&theme=transparent&hide_border=true&title_color=38bdf8&icon_color=0ea5e9&text_color=cbd5e1"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NeonCode-lab&layout=compact&theme=transparent&hide_border=true&title_color=38bdf8&text_color=cbd5e1"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NeonCode-lab&layout=compact&theme=transparent&hide_border=true&title_color=38bdf8&text_color=cbd5e1"/>
 
 </div>
 
+---
 
-
-## `> CONTRIBUTION ACTIVITY`
+## `04 // CONTRIBUTION SIGNAL`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NeonCode-lab&theme=react-dark&hide_border=true&area=true&color=38bdf8&line=0284c7&point=7dd3fc" width="100%" alt="NeonCode contribution graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NeonCode-lab&theme=react-dark&hide_border=true&area=true&color=38bdf8&line=0284c7&point=7dd3fc" width="100%" alt="Contribution Activity"/>
 
 </div>
 
+---
 
-### `STAY DARK. KEEP BUILDING.`
+## `05 // TRANSMISSION`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0c4a6e,100:2563eb&height=100&section=footer"/>
+<div align="center">
+
+```text
+[ SYSTEM ONLINE ]
+
+Identity : NEONCODE-LAB
+Signal   : ACTIVE
+Mission  : CREATE
+Mindset  : UNLIMITED
+
+[ BUILD YOUR OWN UNIVERSE ]
+```
+
+### `I DON'T FOLLOW THE DIGITAL WORLD.`
+
+### `I BUILD MY OWN.`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0c4a6e,100:2563eb&height=120&section=footer"/>
 
 </div>
+
+<!--
+You found something that wasn't meant
+to be seen by everyone.
+
+Welcome to the other side.
+- NEONCODE-LAB
+-->
