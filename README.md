@@ -67,3 +67,13 @@ motto: "Create your own universe."
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0c4a6e,100:2563eb&height=100&section=footer"/>
 
 </div>
+
+<div align="center">
+
+<img src="assets/earth.gif" width="100%" alt="Earth from space"/>
+
+### 🌍 SOMEWHERE IN THIS UNIVERSE
+
+`STAY CURIOUS. KEEP EXPLORING.`
+
+</div>
