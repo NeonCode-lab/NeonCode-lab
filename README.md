@@ -68,6 +68,7 @@ motto: "Create your own universe."
 
 </div>
 
+
 <div align="center">
 
 <img src="assets/earth.gif" width="100%" alt="Earth from space"/>
