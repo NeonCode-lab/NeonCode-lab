@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/neon-anime.png" width="280" />
+<img src="assets/anime.png" width="280" />
 
 # NEONCODE-LAB
 
